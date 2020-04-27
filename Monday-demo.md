@@ -11,14 +11,14 @@ I have a demo with the team monday at noon EDT. I need to show:
 This is working.  
 
 * The `Active Challenges` tab shows all challenges for the logged in user, across all projects
-* The new Search functionality works, with caveats:  https://github.com/topcoder-platform/projects-api/issues/33
+* The new Search functionality works, with caveats:  https://github.com/topcoder-platform/projects-api/issues/33 (Now fixed)
 
 #### Known issues
 
 We're working on a few tweaks to enhance the UI and improve performance:
 
-* https://github.com/topcoder-platform/challenge-engine-ui/issues/171
-* https://github.com/topcoder-platform/challenge-engine-ui/issues/172
+* https://github.com/topcoder-platform/challenge-engine-ui/issues/171 (Fixed)
+* https://github.com/topcoder-platform/challenge-engine-ui/issues/172 (Fixed)
 
 
 ### Create a challenge in the UI
@@ -27,7 +27,7 @@ This is working.  Challenges are created properly in v5.  The auto-save function
 
 #### Known issues
 
-* Gantt chart is inconsistent on create vs. edit page:  https://github.com/topcoder-platform/challenge-engine-ui/issues/175
+* Gantt chart is inconsistent on create vs. edit page:  https://github.com/topcoder-platform/challenge-engine-ui/issues/175 (Fixed, although the hours vs. seconds issue remains)
 * Attachments aren't currently working due to backend issues
 * Created challenges aren't properly migrated to the v4 API, meaning we don't get a legacy ID
 
