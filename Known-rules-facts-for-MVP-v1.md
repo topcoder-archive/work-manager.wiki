@@ -8,3 +8,4 @@
 * Seems like legacy project is not created when we alter prizes
 * Billing account association is not implemented yet. That means even though if the challenge is activated from work manager, it won't be active in reality because billing account is not associated with the legacy project yet and phases won't start for the challenge. User has to manually associate the billing account with legacy project before activating the challenge.
 * Activating a challenge form work manager does not activate the legacy challenge even though we have associated the billing account to the legacy challenge before activating from work manager.
+* User can change the project by searching the project in the search bar located just below the top bar in the right panel. User can also enter the project id or project name (in double quotes) to find the exact project.
