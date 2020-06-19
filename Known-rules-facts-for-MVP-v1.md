@@ -7,5 +7,5 @@
 * Gantt chart of timeline is not updated when user changes the start time of the challenge
 * Seems like legacy project is not created when we alter prizes
 * Billing account association is not implemented yet. That means even though if the challenge is activated from work manager, it won't be active in reality because billing account is not associated with the legacy project yet and phases won't start for the challenge. User has to manually associate the billing account with legacy project before activating the challenge.
-* Activating a challenge form work manager does not activate the legacy challenge even though we have associated the billing account to the legacy challenge before activating from work manager.
+* ~~Activating a challenge form work manager does not activate the legacy challenge even though we have associated the billing account to the legacy challenge before activating from work manager.~~ Seems like we have the implementation to pick the billing account from the legacy project https://github.com/topcoder-platform/challenge-api/blob/3533237d967b39ef14ea1cd69ae3e6c97245248a/src/services/ChallengeService.js#L784
 * User can change the project by searching the project in the search bar located just below the top bar in the right panel. User can also enter the project id or project name (in double quotes) to find the exact project.
